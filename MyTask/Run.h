@@ -8,6 +8,7 @@
 #include "RobStride2.h"
 #include "motorEx.h"
 
+#define Transmission 2.8f
 #pragma pack(1)
 
 typedef struct{
@@ -25,17 +26,18 @@ typedef struct{
 
 typedef struct{
     RobStride_t   Rs_motor;
-    Motor2006Ex_t RM_motor;
     float pos_offset;
-    int8_t inv_motor;
+    int8_t inv_motor;// 电机方向取反标志位
 
-    float exp_rad;
-    float exp_omega;
-    float exp_torque;
+    float exp_rad;   // 期望弧度
+    float exp_omega; // 期望角速度
+    float exp_torque;// 期望扭矩
 
-    PID pos_pid;
-    PID vel_pid;
+    PID pos_pid;     // 位置环PID
+    PID vel_pid;     // 速度环PID
 }Joint_t;
+
+
 
 
 void Motor_Drive(void *param);

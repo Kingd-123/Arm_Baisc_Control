@@ -123,6 +123,7 @@ void MX_FREERTOS_Init(void) {
 /* USER CODE END Header_StartDefaultTask */
 void StartDefaultTask(void const * argument)
 {
+	
   /* init code for USB_DEVICE */
 	Task_Init();
   MX_USB_DEVICE_Init();
