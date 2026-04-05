@@ -135,19 +135,19 @@ void MotorInit(void)
 
 	PID_Init_Pos(&Joint[0], 4.0f, 0.0f, 0.0f, 100.0f, 2.0f); // 位置pid//云台
 	PID_Init_Vel(&Joint[0], 3.0f, 0.005f, 0.0f, 20.0f, 20.0f); // 速度pid
-	RS_Offest_inv(&Joint[0], 1, 4.87897491f);				 // 方向和偏移值//4.87897491
+	RS_Offest_inv(&Joint[0], 1, 3.67897491f);				 // 方向和偏移值//4.87897491
 
-	PID_Init_Pos(&Joint[1], 18.0f, 0.0f, 0.0f, 100.0f, 2.5f); // 大臂
-	PID_Init_Vel(&Joint[1], 12.0f, 0.02f, 0.0f, 20.0f, 20.0f);
-	RS_Offest_inv(&Joint[1], 1, 6.94262552f);
+	PID_Init_Pos(&Joint[1], 10.0f, 0.0f, 0.0f, 100.0f, 2.5f); // 大臂
+	PID_Init_Vel(&Joint[1], 15.0f, 0.2f, 0.0f, 40.0f, 50.0f);
+	RS_Offest_inv(&Joint[1], 1, 6.93462552f);
 
-	PID_Init_Pos(&Joint[2], 18.0f, 0.0f, 0.0f, 100.0f, 4.2f); // 小臂
-	PID_Init_Vel(&Joint[2], 15.0f, 0.01f, 0.0f, 20.0f, 10.0f);
+	PID_Init_Pos(&Joint[2], 15.0f, 0.0f, 0.0f, 100.0f, 4.2f); // 小臂
+	PID_Init_Vel(&Joint[2], 12.0f, 0.5f, 0.0f, 100.0f, 30.0f);
 	RS_Offest_inv(&Joint[2], -1, 2.42568111f);
 
-	PID_Init_Pos(&Joint[3], 22.0f, 0.0f, 0.0f, 100.0f, 20.0f); // 末端-0.33019945
-	PID_Init_Vel(&Joint[3], 2.0f, 0.001f, 0.0f, 20.0f, 20.0f);
-	RS_Offest_inv(&Joint[3], 1, -1.178936615f);
+	PID_Init_Pos(&Joint[3], 1.0f, 0.0f, 0.0f, 100.0f, 20.0f); // 末端-0.33019945
+	PID_Init_Vel(&Joint[3], 2.0f, 0.2f, 0.0f, 50.0f, 20.0f);
+	RS_Offest_inv(&Joint[3], 1, -1.108936615f);
 
 	PID_Init_Pos(&Joint[4], 5.0f, 0.0f, 0.0f, 100.0f, 2.0f); // 末端
 	PID_Init_Vel(&Joint[4], 1.5f, 0.001f, 0.0f, 20.0f, 20.0f);
